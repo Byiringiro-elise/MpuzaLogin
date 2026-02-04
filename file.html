@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mpuza login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">        
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">        
+    <style>
+          body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+         .header {
+            color: #fff;
+            position: fixed;
+            width: 100%;
+            background-color: red;
+            
+        }
+        .main{
+            justify-content: center;
+            display: flex;
+        }
+        .footer {
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            background-color: blue;
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+        fieldset {
+            width: 380px;
+            border: 1px solid #ccc;
+            border-radius: 16px;
+            padding: 32px 28px 28px;
+            box-sizing: border-box;
+            background: #ffffff;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+        }
+        .main fieldset{
+            margin-top: 10%;
+        }
+        legend {
+            padding: 0 12px;
+            margin: auto;
+            text-align: center;
+        }
+         h2 {
+            text-align: center;
+            font-size: 18px;
+            font-weight: 600;
+            color: #1f2937;
+            margin: 12px 0 28px;
+            font-family: sans-serif;
+        }
+        .input-group {
+            position: relative;
+            margin-bottom: 18px;
+        }
+
+        .input-group i {
+            position: absolute;
+            top: 50%;
+            left: 14px;
+            transform: translateY(-50%);
+            color: #9ca3af;
+            font-size: 14px;
+        }
+        .input-group input {
+            width: 75%;
+            padding: 12px 14px 12px 40px;
+            border-radius: 8px;
+            border: 1px solid #d1d5db;
+            font-size: 14px;
+            transition: border-color 0.2s ease;
+        }
+        .input-group input:focus {
+            outline: none;
+            border-color: #3b82f6;
+        }
+        .options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            color: #4b5563;
+            margin-bottom: 22px;
+        }
+        .options label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        .options a {
+            color: #3b82f6;
+            text-decoration: none;
+        }
+
+        .options a:hover {
+            text-decoration: underline;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #3b82f6;
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        button:hover {
+            background: #2563eb;
+        }
+          .toggle-password {
+            position: absolute;
+            top: 50%;
+            right: 40px;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #9ca3af;
+            font-size: 14px;
+        }
+
+        .toggle-password:hover {
+            color: #3b82f6;
+        }
+
+        /* Make space so text doesn't hit the eye */
+        .input-group input {
+            padding-right: 42px;
+        }
+
+        fieldset.input-group{
+            box-sizing: border-box;
+        }
+        .header h1{
+            margin-left: 1%;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header"><h1>Mpuza, Inc</h1></div>
+    <div class="main">
+        <fieldset>
+            <h2>Connect Us proffessionally</h2>
+            <legend><img src="mpuza_logo.jfif" width="50px" height="50px" alt=""></legend>
+            <div class="input-group">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="pass" placeholder="Password" id="input" required>
+                <span class="toggle-password"><i class="fa-regular fa-eye" id="eyeIcon"></i></span>
+            </div>
+            <div class="options">
+                <label for="check"><input type="checkbox">Remember me.</label>
+            </div>
+            <button type="submit">Sign in</button>
+        </fieldset>
+    </div>
+    <div class="footer">Kigali, Rwanda</div>  
+</body>
+</html>
